@@ -1,13 +1,13 @@
 {% set name = "oommfc" %}
-{% set version = "0.66.0" %}
+{% set version = "0.67.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 55772b9cb609bd54a2aeef3aa4620e64450a8546959c18755f764d8eb96ba644
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: a9daed27cca4ddf1bb482de69b34eb82fd86424537177cd0239e62bbf83e9ac9
 
 build:
   noarch: python
