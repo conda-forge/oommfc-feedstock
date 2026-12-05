@@ -1,13 +1,13 @@
 {% set name = "oommfc" %}
-{% set version = "0.66.0" %}
+{% set version = "0.67.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 55772b9cb609bd54a2aeef3aa4620e64450a8546959c18755f764d8eb96ba644
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: a9daed27cca4ddf1bb482de69b34eb82fd86424537177cd0239e62bbf83e9ac9
 
 build:
   noarch: python
@@ -21,12 +21,12 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - oommf ==2.0b0.post1
-    - micromagneticmodel >=0.65.0
-    - micromagnetictests >=0.64.0
-    - ubermagtable >=0.62.0
-    - ubermagutil >=0.64.0
-    - micromagneticdata >=0.66.0
+    - oommf ==2.1a0
+    - micromagneticmodel >=0.66.0
+    - micromagnetictests >=0.64.1
+    - ubermagtable >=0.63.0
+    - ubermagutil >=0.64.1
+    - micromagneticdata >=0.67.0
 
 test:
   requires:
